@@ -327,3 +327,31 @@ main{
         }
     }
 }   
+
+footer{
+    padding: 2% 10%;
+    svg{
+        width: 8rem;
+    }
+    .footer-content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2%;
+        align-items: center;
+        p{
+            font-size: 0.75rem;
+        }
+        img{
+            width: 20vh;
+        }
+        ul{
+            display: flex;
+            gap: 1rem;
+            li{
+                list-style-type: none;
+                font-size: 0.75rem;
+            }
+        }
+    }
+}
