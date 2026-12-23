@@ -47,6 +47,7 @@ main{
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 10rem;
+            margin-bottom: 5%;
             .hero-sintro{
                 margin: 2.5% 0;
             }
@@ -57,7 +58,10 @@ main{
                 font-size: 2.75rem;
             }
             .hero-img{
-                width: 100%;
+                width: 90%;
+            }
+            div{
+                width: 110%;
             }
             .hero-action-btns{
                 display: flex;
@@ -98,6 +102,7 @@ main{
         .block-retaining-clients-container{
             display: flex;
             gap: 2%;
+            margin-bottom: 5%;
             div{
                 position: relative;
                 display: flex;
@@ -122,4 +127,47 @@ main{
             margin-bottom: 5%;
         }
     }
-}
+    section.getlanding{
+        background-color: rgb(0, 117, 235);
+        color: white;
+        display: flex;
+        padding-top: 5%;
+        gap: 2rem;
+        h2{
+            font-size: 2.25rem;
+            margin-bottom: 5%;
+        }
+        img{
+            width: 50%;
+        }
+        .intro-getlanding{
+            margin: 5% 0;
+        }
+        .getlanding-action-btns{
+            display: flex;
+            gap: 0.5rem;
+            p{
+                text-align: center;
+                width: 12   rem;
+                border-radius: 2rem;
+                padding: 0.65rem 3.25rem;
+                border-color: white;
+                color: white;
+                border-style: solid;
+            }
+            p:last-child{
+                color: black;
+                background-color: white;
+            }
+            p:last-child:hover{
+                color: white;
+                background-color: rgb(12, 12, 182);
+                border-color: rgb(12, 12, 182);
+            }
+            p:first-child:hover{
+                background-color: rgb(12, 12, 182);
+            }
+        }
+    }
+    section.
+}   
