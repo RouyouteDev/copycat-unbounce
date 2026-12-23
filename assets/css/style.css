@@ -250,6 +250,25 @@ main{
             }
         }
     }
+    section.video{
+        padding: 5% 10%;
+        display: flex;
+        align-items: flex-end;
+        position: relative;
+        iframe{
+            width: 40vw;
+            height: 50vh;
+            border-style: none;
+        }
+        svg{
+            transform: translate(-25%, 0%);
+        }
+        p{
+            width: 20vw;
+        }
+        color: white;
+        background-color: rgb(9, 12, 150);
+    }
     section.grow{
         text-align: center;
         white-space: nowrap;
@@ -271,7 +290,7 @@ main{
                 white-space: wrap;
                 display: flex;
                 flex-direction: column;
-                gap: 30%;
+                gap: 24%;
                 .see-directory{
                     align-items: center;
                     font-weight: bold;
