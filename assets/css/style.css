@@ -40,7 +40,7 @@ main{
         margin-bottom: 7.5%;
     }
     section{
-        padding: 2% 17%;
+        padding: 2% 10%;
     }
     section.hero{
         .hero-container{
@@ -67,8 +67,8 @@ main{
                 display: flex;
                 gap: 0.5rem;
                 p{
+                    white-space: nowrap;
                     text-align: center;
-                    width: 12   rem;
                     border-radius: 2rem;
                     padding: 0.65rem 3.25rem;
                     border-color: blue;
@@ -148,7 +148,7 @@ main{
             gap: 0.5rem;
             p{
                 text-align: center;
-                width: 12   rem;
+                white-space: nowrap;
                 border-radius: 2rem;
                 padding: 0.65rem 3.25rem;
                 border-color: white;
@@ -216,6 +216,114 @@ main{
                     padding: 1rem;
                 }
             }
+        }
+    }
+    section.account-management{
+        text-align: center;
+        h2{
+            font-size: 2rem;
+            font-weight: 400;
+            margin: 5%;
+        }
+        div.account-management-container{
+            position: relative;
+            justify-content: center;
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 5%;
+            align-items: center;
+            div{
+                position: relative;
+                display: flex;
+                flex-direction: column; 
+                text-align: left;
+                h3{
+                    font-size: 1.5rem;
+                    font-weight: 400;
+                    margin: 2% 0;
+                }
+                svg{
+                    position: relative;
+                    top: 0;
+                    left: -3rem;
+                }
+            }
+        }
+    }
+    section.grow{
+        text-align: center;
+        white-space: nowrap;
+        p.grow-intro{
+            margin: 5%;
+        }
+        h2{
+            font-size: 2rem;
+            font-weight: 400;
+            margin: 5%;
+        }
+        div.grow-container{
+            margin: 0 5%;
+            text-align: left;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10rem;
+            div.grow-content-container{
+                white-space: wrap;
+                display: flex;
+                flex-direction: column;
+                gap: 30%;
+                .see-directory{
+                    align-items: center;
+                    font-weight: bold;
+                    color: rgb(0, 117, 235);
+                }
+                .see-directory:hover{
+                    color: rgb(12, 12, 182);
+                    text-decoration: underline;
+                }
+                .see-directory::after{
+                    content: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.33203 8.00016H12.6654M12.6654 8.00016L7.9987 3.3335M12.6654 8.00016L7.9987 12.6668' stroke='%23214DFF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+                }
+                .see-directory:hover::after{
+                    /* content: url("../img/arrow.png"); */
+                }
+                .grow-content-text{
+                    margin: 5% 0;
+                }
+                div{
+                    margin-top: 10%;
+                }
+                .grow-action-btns{
+                    display: flex;
+                    gap: 0.5rem;
+                    p{
+                        text-align: center;
+                        white-space: nowrap;
+                        border-radius: 2rem;
+                        padding: 0.65rem 3.25rem;
+                        border-color: blue;
+                        color: blue;
+                        border-style: solid;
+                    }
+                    p:last-child{
+                        color: white;
+                        background-color: blue;
+                    }
+                    p:last-child:hover{
+                        color: white;
+                        background-color: rgb(12, 12, 182);
+                        border-color: rgb(12, 12, 182);
+                    }
+                    p:first-child:hover{
+                        background-color: blue;
+                        color: white;
+                    }
+                }
+            }
+        }
+        img{
+            width: 120%;
+            border-radius: 15px;
         }
     }
 }   
