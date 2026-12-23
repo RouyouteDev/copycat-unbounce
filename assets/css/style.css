@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=League+Spartan:wght@100..900&display=swap'); /* MODIFIÉ : Figtree (titres/boutons) + League Spartan (texte) remplacent Barlow */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.barlow-semi-condensed-thin {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-regular {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-medium {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.barlow-semi-condensed-bold {
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.uppercase{
+    text-transform: uppercase;
+}
+
+.font-body {
+    font-family: "League Spartan", sans-serif;
+}
+.font-title {
+    font-family: "Figtree", sans-serif;
+} 
+.title-big {
+    font-size: 3rem;
+} 
+.title-mediumbig {
+    font-size: 2.5rem;
+} 
+.title-medium {
+    font-size: 2rem;
+} 
+.text-action {
+    font-size: 1.125rem;
+} 
+.text-small {
+    font-size: 0.875rem; 
+} 
+
+main{
+    svg{
+        width: 8rem;
+        margin-bottom: 7.5%;
+    }
+    section{
+        padding: 2% 10%;
+    }
+    section.hero{
+        .hero-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10rem;
+            margin-bottom: 5%;
+            .hero-sintro{
+                margin: 2.5% 0;
+            }
+            .hero-intro{
+                margin: 5% 0;
+            }
+            h1{
+                /* MODIFIÉ : ancien font-size: 2.75rem; retiré, géré par la classe .title-xl */
+            }
+            .hero-img{
+                width: 90%;
+            }
+            div{
+                width: 110%;
+            }
+            .hero-action-btns{
+                display: flex;
+                gap: 0.5rem;
+                p{
+                    white-space: nowrap;
+                    text-align: center;
+                    border-radius: 2rem;
+                    padding: 0.65rem 3.25rem;
+                    border-color: blue;
+                    color: blue;
+                    border-style: solid;
+                }
+                p:last-child{
+                    color: white;
+                    background-color: blue;
+                }
+                p:last-child:hover{
+                    color: white;
+                    background-color: rgb(12, 12, 182);
+                    border-color: rgb(12, 12, 182);
+                }
+                p:first-child:hover{
+                    background-color: blue;
+                    color: white;
+                }
+            }
+        }
+    }
+    section.block-retaining-clients{
+        color: white;
+        background-color: rgb(13,38,138);
+        text-align: center;
+        h2{
+            /* MODIFIÉ : ancien font-size: 2rem; retiré, géré par la classe .title-l */
+            font-weight: 400;
+        }
+        .block-retaining-clients-container{
+            display: flex;
+            gap: 2%;
+            margin-bottom: 5%;
+            div{
+                position: relative;
+                display: flex;
+                flex-direction: column; 
+                text-align: left;
+                h3{
+                    /* MODIFIÉ : ancien font-size: 2rem; retiré, géré par la classe .title-m */
+                    font-weight: 400;
+                    margin: 2.5% 0;
+                }
+                svg{
+                    position: relative;
+                    top: 0;
+                    left: -3.5rem;
+                }
+            }
+        }
+        .block-retaining-clients-intro{
+            width: 80%;   
+            margin: 2.5% 0%;
+            margin-left: 10%;
+            margin-bottom: 5%;
+        }
+    }
+    section.getlanding{
+        background-color: rgb(0, 117, 235);
+        color: white;
+        display: flex;
+        padding-top: 5%;
+        gap: 2rem;
+        h2{
+            /* MODIFIÉ : ancien font-size: 2.25rem; retiré, géré par la classe .title-l */
+            margin-bottom: 5%;
+        }
+        img{
+            width: 50%;
+        }
+        .intro-getlanding{
+            margin: 5% 0;
+        }
+        .getlanding-action-btns{
+            display: flex;
+            gap: 0.5rem;
+            p{
+                text-align: center;
+                white-space: nowrap;
+                border-radius: 2rem;
+                padding: 0.65rem 3.25rem;
+                border-color: white;
+                color: white;
+                border-style: solid;
+            }
+            p:last-child{
+                color: black;
+                background-color: white;
+            }
+            p:last-child:hover{
+                color: white;
+                background-color: rgb(12, 12, 182);
+                border-color: rgb(12, 12, 182);
+            }
+            p:first-child:hover{
+                background-color: rgb(12, 12, 182);
+            }
+        }
+    }
+    section.move-faster{
+        background-color: rgb(0, 117, 235);
+        color: white;
+        display: flex;
+        gap: 2rem;
+        svg{
+            position: relative;
+            top: 0;
+            left: -3rem;
+        }
+    }
+    section.integrations{
+        background-color: rgb(212, 231, 255);
+        text-align: center;
+        h2{
+            font-weight: 400;
+            margin: 5%;
+        }
+        p.intro-integrations{
+            margin: 5%;
+        }
+        div.integrations-container{
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 5%;
+            div{
+                display: flex;
+                gap: 1rem;
+                flex-direction: column; 
+                align-items: center;
+                p{
+                    white-space: nowrap;
+                }
+                img{
+                    width: 10vh;
+                    margin-bottom: 5%;
+                    background-color: white;
+                    border-radius: 30%;
+                }
+            }
+            div:nth-child(6), div:nth-child(8){
+                img{
+                    padding: 1rem;
+                }
+            }
+        }
+    }
+    section.account-management{
+        text-align: center;
+        h2{
+            /* MODIFIÉ : ancien font-size: 2rem; retiré, géré par la classe .title-l */
+            font-weight: 400;
+            margin: 5%;
+        }
+        div.account-management-container{
+            position: relative;
+            justify-content: center;
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 5%;
+            align-items: center;
+            div{
+                position: relative;
+                display: flex;
+                flex-direction: column; 
+                text-align: left;
+                h3{
+                    font-weight: 400;
+                    margin: 2% 0;
+                }
+                svg{
+                    position: relative;
+                    top: 0;
+                    left: -3rem;
+                }
+            }
+        }
+    }
+    section.video{
+        padding: 5% 10%;
+        display: flex;
+        align-items: flex-end;
+        position: relative;
+        iframe{
+            width: 40vw;
+            height: 50vh;
+            border-style: none;
+        }
+        svg{
+            transform: translate(-25%, 0%);
+        }
+        p{
+            width: 20vw;
+        }
+        color: white;
+        background-color: rgb(9, 12, 150);
+    }
+    section.grow{
+        text-align: center;
+        white-space: nowrap;
+        p.grow-intro{
+            margin: 5%;
+        }
+        h2{
+            font-weight: 400;
+            margin: 5%;
+        }
+        div.grow-container{
+            margin: 0 5%;
+            text-align: left;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10rem;
+            div.grow-content-container{
+                white-space: wrap;
+                display: flex;
+                flex-direction: column;
+                gap: 24%;
+                .see-directory{
+                    align-items: center;
+                    font-weight: bold;
+                    color: rgb(0, 117, 235);
+                }
+                .see-directory:hover{
+                    color: rgb(12, 12, 182);
+                    text-decoration: underline;
+                }
+                .see-directory::after{
+                    content: url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M3.33203 8.00016H12.6654M12.6654 8.00016L7.9987 3.3335M12.6654 8.00016L7.9987 12.6668' stroke='%23214DFF' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+                }
+                .grow-content-text{
+                    margin: 5% 0;
+                }
+                div{
+                    margin-top: 10%;
+                }
+                .grow-action-btns{
+                    display: flex;
+                    gap: 0.5rem;
+                    p{
+                        text-align: center;
+                        white-space: nowrap;
+                        border-radius: 2rem;
+                        padding: 0.65rem 3.25rem;
+                        border-color: blue;
+                        color: blue;
+                        border-style: solid;
+                    }
+                    p:last-child{
+                        color: white;
+                        background-color: blue;
+                    }
+                    p:last-child:hover{
+                        color: white;
+                        background-color: rgb(12, 12, 182);
+                        border-color: rgb(12, 12, 182);
+                    }
+                    p:first-child:hover{
+                        background-color: blue;
+                        color: white;
+                    }
+                }
+            }
+        }
+        img{
+            width: 120%;
+            border-radius: 15px;
+        }
+    }
+}   
+
+footer{
+    padding: 2% 10%;
+    svg{
+        width: 8rem;
+    }
+    .footer-content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 2%;
+        align-items: center;
+        p{
+            font-size: 0.75rem;
+        }
+        img{
+            width: 20vh;
+        }
+        ul{
+            display: flex;
+            gap: 1rem;
+            li{
+                list-style-type: none;
+                font-size: 0.75rem;
+            }
+        }
+    }
+}
