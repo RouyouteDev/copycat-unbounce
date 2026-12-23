@@ -87,4 +87,39 @@ main{
             }
         }
     }
+    section.block-retaining-clients{
+        color: white;
+        background-color: rgb(13,38,138);
+        text-align: center;
+        h2{
+            font-size: 2rem;
+            font-weight: 400;
+        }
+        .block-retaining-clients-container{
+            display: flex;
+            gap: 2%;
+            div{
+                position: relative;
+                display: flex;
+                flex-direction: column; 
+                text-align: left;
+                h3{
+                    font-size: 2rem;
+                    font-weight: 400;
+                    margin: 2.5% 0;
+                }
+                svg{
+                    position: relative;
+                    top: 0;
+                    left: -3.5rem;
+                }
+            }
+        }
+        .block-retaining-clients-intro{
+            width: 80%;   
+            margin: 2.5% 0%;
+            margin-left: 10%;
+            margin-bottom: 5%;
+        }
+    }
 }
