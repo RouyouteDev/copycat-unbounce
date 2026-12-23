@@ -169,5 +169,15 @@ main{
             }
         }
     }
-    section.
+    section.move-faster{
+        background-color: rgb(0, 117, 235);
+        color: white;
+        display: flex;
+        gap: 2rem;
+        svg{
+            position: relative;
+            top: 0;
+            left: -3rem;
+        }
+    }
 }   
